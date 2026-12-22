@@ -8,7 +8,7 @@
   <a href="mailto:karroumkhalid6@gmail.com"><b>Say hello ↗</b></a>
 </p>
 
-<p align="center"><sub>Master d’Excellence · Data Science & Information Systems Security · PFE internship: January 2027, 6 months</sub></p>
+<p align="center"><sub>Master d’Excellence · Data Science & Information Systems Security · PFE internship: February 2027, 6 months</sub></p>
 
 <br />
 

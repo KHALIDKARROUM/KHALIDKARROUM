@@ -21,6 +21,10 @@
 ### SELECTED WORK ↘
 
 <p align="center">
+  <a href="https://github.com/KHALIDKARROUM/TailRisk"><img src="assets/tailrisk.svg" alt="TailRisk · Tomorrow's loss to which model to trust · Market risk & model validation" width="99%" /></a>
+</p>
+<p align="center"><sub><a href="https://khalidkarroum.github.io/TailRisk/"><b>Open the TailRisk live dashboard ↗</b></a></sub></p>
+<p align="center">
   <a href="https://github.com/KHALIDKARROUM/prices_monitor"><img src="assets/price-monitor.svg" alt="Price Monitor · Market signals to better decisions · Time series & analytics" width="49%" /></a>
   <a href="https://github.com/KHALIDKARROUM/NetGuard"><img src="assets/netguard.svg" alt="NetGuard · Network traffic to threat detection · Machine learning & security" width="49%" /></a>
 </p>

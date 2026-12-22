@@ -21,7 +21,7 @@
 ### SELECTED WORK ↘
 
 <p align="center">
-  <a href="https://github.com/KHALIDKARROUM/TailRisk"><img src="assets/tailrisk.svg" alt="TailRisk · Tomorrow's loss to which model to trust · Market risk & model validation" width="99%" /></a>
+  <a href="https://github.com/KHALIDKARROUM/TailRisk"><img src="assets/tailrisk.svg" alt="TailRisk · Moroccan risks to which model to trust · Market risk in dirhams & model validation" width="99%" /></a>
 </p>
 <p align="center"><sub><a href="https://khalidkarroum.github.io/TailRisk/"><b>Open the TailRisk live dashboard ↗</b></a></sub></p>
 <p align="center">
